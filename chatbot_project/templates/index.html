@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chatbot</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/static/css/style.css"/>
+</head>
+<body>
+
+  <div class="wrapper">
+
+    <div class="logo-icon">C</div>
+    <div class="app-name">CHATBOT</div>
+    <div class="tagline">Ask me anything</div>
+
+    <div id="voice-bar">
+      <div class="waves">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <span id="voice-txt">Sun raha hoon... bolo</span>
+      <button class="btn-stop" onclick="stopMic()">Rok do</button>
+    </div>
+
+    <div class="search-wrap">
+      <textarea
+        id="search-input"
+        placeholder="enter here"
+        rows="1"
+        autofocus
+      ></textarea>
+      <div class="actions">
+        <button id="btn-mic" onclick="toggleMic()">🎤</button>
+        <button id="btn-send" onclick="send()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="chips">
+      <div class="chip" onclick="useChip(this)">Aaj ka plan banana hai</div>
+      <div class="chip" onclick="useChip(this)">Python mein help chahiye</div>
+      <div class="chip" onclick="useChip(this)">Koi fact batao</div>
+      <div class="chip" onclick="useChip(this)">Email likhne mein help</div>
+    </div>
+
+    <div class="hint">Powered by GPT-4o &nbsp;·&nbsp; Hindi & English supported</div> 
+
+  </div>
+
+  <script src="/static/js/script.js"></script>
+</body>
+</html>
