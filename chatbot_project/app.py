@@ -17,6 +17,7 @@ llm = ChatOpenAI(
     streaming=True,
 )
 
+
 SYSTEM_PROMPT = (
     "You are a brilliant, warm, and witty AI assistant called Chatbot. "
     "You answer anything clearly and helpfully. "
@@ -72,3 +73,6 @@ def clear_history():
 
 if __name__ == "__main__":
     app.run(debug=True, threaded=True)
+
+
+import OS
